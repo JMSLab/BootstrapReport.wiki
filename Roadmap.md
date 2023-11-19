@@ -1,3 +1,2 @@
 * Functionality
-  * Installation
   * PyShiny implementation
